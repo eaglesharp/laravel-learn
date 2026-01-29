@@ -62,8 +62,8 @@ function createProduct() {
                     <button onclick="deleteProduct(${p.id})">Delete</button>
                  </div>` + document.getElementById('list').innerHTML;
 
-            // document.getElementById('name').value = '';
-            // document.getElementById('price').value = '';
+            document.getElementById('name').value = '';
+            document.getElementById('price').value = '';
         })
         .catch(err => {
             let msg = err.response?.data?.message || 'Validation error';

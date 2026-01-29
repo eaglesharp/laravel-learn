@@ -9,6 +9,11 @@ use DB;
 class ProductController extends Controller
 {
 
+    public function __construct()
+    {
+        dd("est");
+    }
+
     public function index()
     {
 

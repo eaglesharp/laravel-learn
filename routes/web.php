@@ -6,6 +6,8 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ProductAjaxController;
 
+use App\Http\Controllers\QueueDemoController;
+
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -68,4 +70,7 @@ Route::get('/export-products', [ProductController::class, 'export']);
 Route::get('/ajax-advanced', [ProductAjaxController::class, 'index']);
 Route::post('/ajax/products', [ProductAjaxController::class, 'store']);
 Route::delete('/ajax/products/{id}', [ProductAjaxController::class, 'destroy']);
+
+Route::get('/queue-demo', [QueueDemoController::class, 'sendEmail']);
+
 
